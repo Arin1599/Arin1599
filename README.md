@@ -74,7 +74,8 @@ Previously at **Tata Steel, Jamshedpur**, I worked in automation and industrial 
 
 ## 🎓 Background
 
-- **M.Tech. in Chemical Engineering, Indian Institute of Technology (IIT) Kanpur** — 2021–2023
+- **M.Tech. in Chemical Engineering, Indian Institute of Technology (IIT) Kanpur** — 2021–2023, CPI 8.67/10
+- **B.Tech. in Chemical Engineering, Madan Mohan Malaviya University of Technology, Gorakhpur** — 2017–2021, CGPA 8.28/10 (First Division with Honours)
 - **Associate – Data Scientist, PwC India** — industrial AI & digital transformation
 - **Technologist – Data Scientist, Tata Steel** — automation & industrial data, Jamshedpur
 
