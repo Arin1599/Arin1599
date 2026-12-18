@@ -29,7 +29,7 @@ At **PwC India**, I own the end-to-end development and deployment of **nine prod
 - 🔁 **Closed-loop optimisation** — model-derived setpoints written back to the PLC, connecting predictive analytics directly with real-time process control
 - ☁️ **Cloud deployment** — Python/Pandas pipelines deployed on **Oracle Cloud Infrastructure (OCI)** / **Oracle AI Data Platform (AIDP)**; used PySpark in Spark notebooks in one project
 
-Previously at **Tata Steel, Jamshedpur**, I worked in automation and industrial data — building ML models for coke plant operations, including a coke battery heating digital twin contributing to **~₹2 Cr in annual savings**, a GenAI agent for semantic search over SOPs, a text-to-SQL agent for operational databases, and real-time OPC dashboards.
+Previously at **Tata Steel, Jamshedpur**, I worked in automation and industrial data — building ML models for coke plant operations, including coking time prediction and stamping optimisation / cake breakage prediction on on-premises Oracle plant data, a GenAI agent for semantic search over SOPs, and a text-to-SQL agent for operational databases.
 
 > My favourite problems live at the intersection of **process data, machine learning, and decisions that have to work at 3 a.m. on a plant floor.**
 
@@ -44,13 +44,13 @@ Previously at **Tata Steel, Jamshedpur**, I worked in automation and industrial 
 `Pandas` · `NumPy` · `Scikit-learn` · `XGBoost` · `TensorFlow` · `Keras`
 
 **Data & Cloud**
-`Oracle Cloud Infrastructure (OCI)` · `Oracle AI Data Platform (AIDP)` · `BigQuery` · `Google Cloud Functions` · end-to-end data pipelines · `PySpark / Spark notebooks (used in one project)`
+`Oracle Cloud Infrastructure (OCI)` · `Oracle AI Data Platform (AIDP)` · `Oracle databases (on-premises)` · `Google Cloud Functions` · end-to-end data pipelines · `PySpark / Spark notebooks (used in one project)`
 
 **GenAI**
 `LangChain` · `Langflow` · `OpenAI API` · `Google ADK` · vector embeddings · RAG · text-to-SQL agents
 
 **Apps, visualisation & industrial systems**
-`Streamlit` · `Flask` · `Plotly` · `Dash` · `Looker Studio` · `REST APIs` · `OPC DA/UA` · `PLC setpoint integration` · real-time process data
+`Streamlit` · `Flask` · `Plotly` · `Dash` · `REST APIs` · `OPC DA/UA` · `PLC setpoint integration` · real-time process data
 
 ---
 
@@ -59,7 +59,8 @@ Previously at **Tata Steel, Jamshedpur**, I worked in automation and industrial 
 ### Industrial AI in production
 - **Furnace digital twins** — predictive models for submerged arc furnaces, from raw process signals to optimised setpoints delivered back into closed-loop control.
 - **Boiler intelligence** — tube-leakage detection and golden-batch operating recommendations for operators.
-- **Coking time prediction** — XGBoost modelling on historical coke-plant process data processed in BigQuery, monitored through Looker Studio dashboards.
+- **Coking time prediction** — XGBoost modelling on historical coke-plant process data from on-premises Oracle databases, improving coke yield consistency and pushings per shift.
+- **Stamping optimisation** — real-time SCP-car and coal-fines moisture data to predict coal-cake breakage before charging.
 - **GenAI for operations** — an SOP retrieval agent using vector embeddings that cut lookup time from ~10 minutes to under 1 minute, plus a text-to-SQL agent for natural-language querying of operational data.
 
 ### Open experiments & tools on GitHub
